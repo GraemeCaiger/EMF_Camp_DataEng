@@ -1,0 +1,4 @@
+2026-11-30 00:52:39 - WARNING - test_mqtt_etl -test_payload_decode_type - Payload datatype value counts: {<class 'str'>: 1926731, <class 'float'>: 519}
+2026-11-30 00:52:41 - WARNING - test_mqtt_etl -test_payload_decode_type - Count of null values in the payload data: 519
+2026-11-30 00:52:56 - INFO - test_mqtt_etl -test_QA_postgreSQL_load - Data matches after accounting for row order and timestamp precision.
+2026-11-30 00:53:07 - INFO - test_mqtt_etl -test_QA_postgreSQL_load - Data matches after accounting for row order and timestamp precision.
