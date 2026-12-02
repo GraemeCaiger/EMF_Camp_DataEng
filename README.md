@@ -38,7 +38,8 @@ Questions to consider: what normalisation level? Reasons to choose given fact or
 
 
 
-
+## Temp tfidf wordcloud on dash 
+![](Documentation/Assets/quickwords.png)
 
 
 
